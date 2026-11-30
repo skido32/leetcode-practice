@@ -26,7 +26,7 @@
 ## 5. 二分探索
 - [~] 704. Binary Search
 - [x] 35. Search Insert Position
-- [ ] 278. First Bad Version
+- [x] 278. First Bad Version
 
 ## 6. 連結リスト
 - [ ] 206. Reverse Linked List
