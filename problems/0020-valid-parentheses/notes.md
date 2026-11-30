@@ -30,3 +30,8 @@ s.each_char do |ch|
 end
 stack.empty?
 ```
+
+## 復習（2026-11-30）
+- `/hint` なし・一発で全テスト通過。前回の3つのつまずき（バッククォート、`in`、最後に空かの確認）はすべて解消
+- 「対応しなければ false、それ以外は pop」の形で書けた。空のスタックで閉じカッコが来ても `open_char[-1]` が `nil` になり false を返す
+- 改善点: 最後の `if open_char.size == 0 ... true else false` は `open_char.empty?` の1行でよい

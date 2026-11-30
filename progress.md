@@ -22,3 +22,4 @@
 | 2026-11-28 | 121. Best Time to Buy and Sell Stock（復習） | Easy | ここまでの最小値を持ち歩く | 自力（/hint なし・一発） | — | ブロック変数 p が再発、メソッド名と同じ変数名 |
 | 2026-11-28 | 35. Search Insert Position | Easy | 二分探索 | 自力（/hint なし。問いかけで3か所修正） | — | = と ==、mid の計算、抜けたあとは left が入れる場所 |
 | 2026-11-30 | 643. Maximum Average Subarray I（復習） | Easy | スライディングウィンドウ（固定幅） | 自力（/hint なし。最後の割り算だけ問いかけで修正） | — | / 4 と例の数字を直接書くクセが再発、to_f |
+| 2026-11-30 | 20. Valid Parentheses（復習） | Easy | スタック | 自力（/hint なし・一発） | — | 前回のつまずきは全部解消。最後は empty? だけでよい |

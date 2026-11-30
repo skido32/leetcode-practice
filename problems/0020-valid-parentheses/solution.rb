@@ -1,27 +1,21 @@
 # @param {String} s
 # @return {Boolean}
 def is_valid(s)
-  open_ch = []
+  open_char = []
   s.each_char do |ch|
-    if ["(","{","["].include?(ch)
-      open_ch << ch
+    if ch == "(" || ch == "{" || ch == "["
+      open_char << ch
+    elsif ch == ")" && open_char[-1] != "("
+      return false
+    elsif ch == "}" && open_char[-1] != "{"
+      return false
+    elsif ch == "]" && open_char[-1] != "["
+      return false
     else
-      if open_ch.size != 0 
-        if ch == ")" && open_ch[-1] == "("
-          open_ch.pop
-        elsif ch == "}" && open_ch[-1] == "{"
-          open_ch.pop
-        elsif ch == "]" && open_ch[-1] == "["
-          open_ch.pop
-        else
-          return false
-        end
-      else
-        return false
-      end
+      open_char.pop
     end
   end
-  if open_ch.size == 0
+  if open_char.size == 0
     return true
   else
     return false
