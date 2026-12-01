@@ -21,7 +21,7 @@
 
 ## 4. スタックとキュー
 - [x] 20. Valid Parentheses
-- [~] 232. Implement Queue using Stacks
+- [x] 232. Implement Queue using Stacks
 
 ## 5. 二分探索
 - [~] 704. Binary Search

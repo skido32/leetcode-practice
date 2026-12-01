@@ -13,13 +13,11 @@ class MyQueue
   # @return {Integer}
   def pop()
     if @b.size == 0
-      while @a.size > 1
+      while @a.size > 0
         @b << @a.pop
       end
-      @a.pop
-    else
-      @b.pop
     end
+    return @b.pop
   end
 
   # @return {Integer}
@@ -29,7 +27,7 @@ class MyQueue
         @b << @a.pop
       end
     end
-    @b.last
+    return @b.last
   end
 
   # @return {Boolean}
