@@ -28,3 +28,4 @@
 | 2026-12-01 | 232. Implement Queue using Stacks（復習） | Easy | スタック2本（入れる用・出す用） | 自力（/hint なし・一発） | — | 前回の pop の特別扱いが消え、peek と同じ形に統一。ならして O(1) も説明できた |
 | 2026-12-01 | 704. Binary Search（復習） | Easy | 二分探索 | 自力（/hint なし・一発） | — | 前回の「配列を切る」は解消。計算量を最初 n と答えた（半分ずつ → log n） |
 | 2026-12-02 | 21. Merge Two Sorted Lists | Easy | 連結リスト（ダミーノード＋tail） | ヒントあり（/hint 段階4まで） | — | dummy / tail の役割が分かりにくかった。list2.next だけで名札を動かさず無限ループ、tail を進めず最後の1個だけ残る |
+| 2026-12-02 | 876. Middle of the Linked List | Easy | 連結リスト（2回たどる：数える → n/2 回進む） | ヒントあり（/hint 段階1 + 問いかけ） | — | 3番目に行くのは2回進む（off-by-one）、count/2.times の優先順位 |
