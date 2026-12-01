@@ -24,7 +24,7 @@
 - [x] 232. Implement Queue using Stacks
 
 ## 5. 二分探索
-- [~] 704. Binary Search
+- [x] 704. Binary Search
 - [x] 35. Search Insert Position
 - [x] 278. First Bad Version
 
