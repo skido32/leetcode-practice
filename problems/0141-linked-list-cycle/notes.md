@@ -18,3 +18,19 @@
 ## 次に同じ問題を見たら
 - たどった結末は2通り: nil に着く（false） / 同じノードに戻る（true）
 - 「前にも通った？」→ Set にノードを入れる。O(1) なら速い指と遅い指
+
+## 発展: 速い指と遅い指（コードを見た）
+```ruby
+slow = head
+fast = head
+while fast && fast.next
+  slow = slow.next
+  fast = fast.next.next
+  return true if slow.equal?(fast)
+end
+false
+```
+- 輪っかがあれば、輪の中で1周ごとに差が1ずつ縮まり、必ず同じノードで出会う（飛び越えない）
+- 輪っかがなければ fast が先に nil に着く
+- 「進めてから比べる」。最初は両方 head なので、先に比べるとすぐ true になってしまう
+- 時間 O(n) / 空間 O(1)
