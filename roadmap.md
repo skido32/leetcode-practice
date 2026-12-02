@@ -32,7 +32,7 @@
 - [~] 206. Reverse Linked List
 - [~] 21. Merge Two Sorted Lists
 - [~] 876. Middle of the Linked List
-- [ ] 141. Linked List Cycle
+- [~] 141. Linked List Cycle
 
 ## 7. 二分木（再帰）
 - [ ] 104. Maximum Depth of Binary Tree
