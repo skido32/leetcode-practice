@@ -30,3 +30,4 @@
 | 2026-12-02 | 21. Merge Two Sorted Lists | Easy | 連結リスト（ダミーノード＋tail） | ヒントあり（/hint 段階4まで） | — | dummy / tail の役割が分かりにくかった。list2.next だけで名札を動かさず無限ループ、tail を進めず最後の1個だけ残る |
 | 2026-12-02 | 876. Middle of the Linked List | Easy | 連結リスト（2回たどる：数える → n/2 回進む） | ヒントあり（/hint 段階1 + 問いかけ） | — | 3番目に行くのは2回進む（off-by-one）、count/2.times の優先順位 |
 | 2026-12-02 | 141. Linked List Cycle | Easy | 見たものを覚える（Set にノードを入れる） | ヒントあり（/hint 段階3まで） | — | ノードそのものを Set に入れられる（値が同じでも別扱い）。判定は Set の大きさの比較で自分なりに工夫 |
+| 2026-12-02 | 104. Maximum Depth of Binary Tree | Easy | 二分木の再帰（部分木に同じ質問） | ヒントあり（/hint 段階2 + 問いかけ）→ 一発で通過 | — | 部分木の根を渡す（葉ではない）。再帰の空間 O(h) が分かりにくかった |
