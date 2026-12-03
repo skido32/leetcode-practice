@@ -37,7 +37,7 @@
 ## 7. 二分木（再帰）
 - [~] 104. Maximum Depth of Binary Tree
 - [~] 226. Invert Binary Tree
-- [ ] 100. Same Tree
+- [x] 100. Same Tree
 - [ ] 101. Symmetric Tree
 - [ ] 543. Diameter of Binary Tree
 
