@@ -14,10 +14,10 @@ def reverse_list(head)
   prev = nil
   curr = head
   while curr
-    nxt = curr.next
+    nex = curr.next
     curr.next = prev
     prev = curr
-    curr = nxt
+    curr = nex
   end
   return prev
 end
