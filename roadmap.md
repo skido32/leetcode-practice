@@ -30,7 +30,7 @@
 
 ## 6. 連結リスト
 - [x] 206. Reverse Linked List
-- [~] 21. Merge Two Sorted Lists
+- [x] 21. Merge Two Sorted Lists
 - [~] 876. Middle of the Linked List
 - [~] 141. Linked List Cycle
 
