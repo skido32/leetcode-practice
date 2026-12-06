@@ -38,7 +38,7 @@
 - [~] 104. Maximum Depth of Binary Tree
 - [~] 226. Invert Binary Tree
 - [x] 100. Same Tree
-- [ ] 101. Symmetric Tree
+- [~] 101. Symmetric Tree
 - [ ] 543. Diameter of Binary Tree
 
 ## 8. 動的計画法（DP）入門
