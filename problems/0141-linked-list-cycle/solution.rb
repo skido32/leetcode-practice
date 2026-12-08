@@ -12,16 +12,4 @@ require_relative "../../lib/helpers"
 # @param {ListNode} head
 # @return {Boolean}
 def has_cycle(head)
-  s = Set.new
-  node = head
-  while node
-    count_b = s.size
-    s << node
-    count_a = s.size
-    if count_b == count_a
-      return true
-    end
-    node = node.next
-  end
-  return false
 end
