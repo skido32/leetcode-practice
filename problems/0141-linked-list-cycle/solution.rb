@@ -1,4 +1,3 @@
-require "set"
 require_relative "../../lib/helpers"
 
 # Definition for singly-linked list.
@@ -12,4 +11,14 @@ require_relative "../../lib/helpers"
 # @param {ListNode} head
 # @return {Boolean}
 def has_cycle(head)
+  fast = head
+  slow = head
+  while fast && fast.next
+    fast = fast.next.next
+    slow = slow.next
+    if fast == slow
+      return true
+    end
+  end
+  return false
 end
