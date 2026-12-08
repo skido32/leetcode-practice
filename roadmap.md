@@ -31,7 +31,7 @@
 ## 6. 連結リスト
 - [x] 206. Reverse Linked List
 - [x] 21. Merge Two Sorted Lists
-- [~] 876. Middle of the Linked List
+- [x] 876. Middle of the Linked List
 - [~] 141. Linked List Cycle
 
 ## 7. 二分木（再帰）

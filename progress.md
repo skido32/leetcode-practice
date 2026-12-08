@@ -37,3 +37,4 @@
 | 2026-12-06 | 206. Reverse Linked List（復習） | Easy | 連結リスト（3つのポインタで付け替え） | 自力（/hint なし。問いかけで2か所修正） | — | 余分な nex = nex.next、return curr（抜けたら prev が先頭） |
 | 2026-12-06 | 21. Merge Two Sorted Lists（復習） | Easy | 連結リスト（ダミーノード＋tail） | 自力（/hint なし・一発） | — | 前回（段階4まで）のつまずきは全部解消 |
 | 2026-12-09 | 543. Diameter of Binary Tree | Easy | 二分木の再帰（深さを返しつつ最大を記録） | ヒントあり（/hint 段階3 + 解説） | — | なぜ正しいかが難しかった（てっぺん・返す値と記録する値の違い）。同じ再帰を2回呼んで 2^n でタイムアウト |
+| 2026-12-09 | 876. Middle of the Linked List（復習） | Easy | 連結リスト（2回たどる） | 自力（/hint なし。問いかけで1か所修正） | — | 前回と同じく最初 count.times と書いた（進む回数は count / 2） |

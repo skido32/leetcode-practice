@@ -11,14 +11,14 @@ require_relative "../../lib/helpers"
 # @param {ListNode} head
 # @return {ListNode}
 def middle_node(head)
-  list = head
   count = 0
-  while list
+  node = head
+  while head
     count += 1
-    list = list.next
-  end
-  (count/2).times do
     head = head.next
   end
-  return head
+  (count/2).times do
+    node = node.next
+  end
+  return node
 end
