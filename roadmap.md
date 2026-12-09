@@ -35,7 +35,7 @@
 - [x] 141. Linked List Cycle
 
 ## 7. 二分木（再帰）
-- [~] 104. Maximum Depth of Binary Tree
+- [x] 104. Maximum Depth of Binary Tree
 - [~] 226. Invert Binary Tree
 - [x] 100. Same Tree
 - [~] 101. Symmetric Tree

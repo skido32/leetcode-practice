@@ -13,7 +13,8 @@ require_relative "../../lib/helpers"
 # @return {Integer}
 def max_depth(root)
   if root == nil
-    return 0
+    0
+  else
+    [max_depth(root.left),max_depth(root.right)].max + 1
   end
-  return [max_depth(root.left),max_depth(root.right)].max + 1
 end
