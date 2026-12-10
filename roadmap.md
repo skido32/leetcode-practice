@@ -43,7 +43,7 @@
 
 ## 8. 動的計画法（DP）入門
 - [x] 509. Fibonacci Number
-- [ ] 70. Climbing Stairs
+- [~] 70. Climbing Stairs
 - [ ] 746. Min Cost Climbing Stairs
 
 ## 9. 数学・ビット演算
