@@ -12,11 +12,10 @@ require_relative "../../lib/helpers"
 # @param {TreeNode} root
 # @return {TreeNode}
 def invert_tree(root)
-  if root == nil
-    return nil
+  if root != nil
+    root.left,root.right = root.right,root.left
+    invert_tree(root.left)
+    invert_tree(root.right)
   end
-  copy_left = root.left
-  root.left = invert_tree(root.right)
-  root.right = invert_tree(copy_left)
-  return root
+  root
 end
